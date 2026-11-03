@@ -69,3 +69,8 @@ Needs Python 3 with `pandas`, `numpy`, `scikit-learn`, `matplotlib` and `joblib`
 
 # SS3 Part C - Video Presentation
 - [Video presentation](https://stadiomultiversity-my.sharepoint.com/personal/26303337_stadio_ac_za/_layouts/15/stream.aspx?id=%2Fpersonal%2F26303337%5Fstadio%5Fac%5Fza%2FDocuments%2FCAP182%20SS3%2FSTADIOchoice%5FPresentationKM%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E66080279%2Da094%2D45b1%2Db002%2D2f4e525058fa )
+
+
+# SS3 Part D - Time split test 
+I performed a time split based on one of the client questions on whether a time orded split would change the picture. Link to results : 
+- [SS3_PartD_time_split](SS3_PartD_time_split.ipynb)
