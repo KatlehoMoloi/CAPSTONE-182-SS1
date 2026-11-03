@@ -74,3 +74,4 @@ Needs Python 3 with `pandas`, `numpy`, `scikit-learn`, `matplotlib` and `joblib`
 # SS3 Part D - Time split test 
 I performed a time split based on one of the client questions on whether a time orded split would change the picture. Link to results : 
 - [SS3_PartD_time_split](SS3_PartD_time_split.ipynb)
+The questions posed : https://github.com/KatlehoMoloi/CAPSTONE-182-SS1/discussions/1
